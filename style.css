@@ -1,0 +1,387 @@
+/* ========================================= */
+/* POLICAJNÁ NÁBOROVÁ STRÁNKA – RED & BLUE  */
+/* Elegancia, blikanie, žiadne chyby         */
+/* ========================================= */
+
+:root {
+    --blue: #001f3f;
+    --red: #dc2626;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+    --dark: #212529;
+    --glass: rgba(255, 255, 255, 0.95);
+    --blur: blur(16px);
+    --shadow: 0 15px 40px rgba(0,0,0,0.1);
+    --transition: all 0.3s ease;
+}
+
+/* ========================================= */
+/* POZADIE – ČERVENÁ + MODRÁ SIRENA EFEKT   */
+/* ========================================= */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #e6f0ff;
+    color: var(--dark);
+    line-height: 1.7;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: repeating-linear-gradient(
+        90deg,
+        transparent 0%,
+        transparent 15%,
+        var(--red) 15%,
+        var(--red) 20%,
+        transparent 20%,
+        transparent 35%,
+        var(--blue) 35%,
+        var(--blue) 40%,
+        transparent 40%
+    );
+    background-size: 400% 100%;
+    opacity: 0.4;
+    animation: sirenFlash 2s linear infinite;
+    z-index: -1;
+    pointer-events: none;
+}
+
+@keyframes sirenFlash {
+    0%   { background-position: 0% 0; }
+    100% { background-position: 100% 0; }
+}
+
+/* ========================================= */
+/* KONTAJNER – SKLENENÝ EFEKT                */
+/* ========================================= */
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    background: var(--glass);
+    backdrop-filter: var(--blur);
+    -webkit-backdrop-filter: var(--blur);
+    box-shadow: var(--shadow);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+/* ========================================= */
+/* LOGO NA VRCHU                             */
+/* ========================================= */
+.logo-section {
+    background: var(--blue);
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--white);
+}
+
+.pz-logo {
+    width: 140px;
+    height: 140px;
+    border: 5px solid var(--white);
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: var(--transition);
+}
+
+.pz-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.unit-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4em;
+    margin: 20px 0 8px;
+    font-weight: 700;
+}
+
+.unit-subtitle {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* ========================================= */
+/* HERO – OBRÁZOK AKO POZADIE NADPISU        */
+/* ========================================= */
+.hero {
+    height: 420px;
+    background: 
+        linear-gradient(rgba(0,31,63,0.85), rgba(0,51,102,0.75)),
+        url('https://www.minv.sk/swift_data/source/images/stansapolicajtom2.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2em;
+    margin-bottom: 16px;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+}
+
+.hero p {
+    font-size: 1.35em;
+    font-weight: 500;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* ========================================= */
+/* HLAVNÝ OBSAH                              */
+/* ========================================= */
+main { padding: 50px 40px; }
+
+section { margin-bottom: 55px; }
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--blue);
+    font-size: 2.1em;
+    margin-bottom: 22px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 60px; height: 4px;
+    background: var(--red);
+    border-radius: 2px;
+}
+
+.intro {
+    background: var(--light-bg);
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid var(--blue);
+    font-size: 1.1em;
+    line-height: 1.8;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* POŽIADAVKY */
+.requirements {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.req-item {
+    background: var(--white);
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid var(--blue);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.req-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.req-item i {
+    color: var(--blue);
+    font-size: 1.7em;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.req-item strong {
+    color: var(--blue);
+    font-size: 1.15em;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* PROCES */
+.process {
+    counter-reset: step;
+    padding-left: 10px;
+}
+
+.process li {
+    counter-increment: step;
+    margin: 18px 0;
+    padding-left: 55px;
+    position: relative;
+    font-size: 1.05em;
+}
+
+.process li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 0;
+    width: 36px; height: 36px;
+    background: var(--blue);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.process li strong { color: var(--blue); }
+
+/* FORMULÁR */
+.form-section {
+    background: var(--light-bg);
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #dee2e6;
+    margin: 40px 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-blue);
+             }
+
+input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: var(--transition);
+}
+select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: var(--transition);
+ }
+textarea { 
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: var(--transition);
+}
+
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(0,31,63,0.15);
+}
+
+textarea { min-height: 120px; resize: vertical; }
+
+/* NAHRAĎ STARÝ .checkbox-group TÝMTO: */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 18px 0;
+    font-size: 0.95em;
+}
+
+/* PRIDAŤ POD TO: */
+.checkbox-group input[type="checkbox"] {
+    margin: 0;
+}
+
+.submit-wrapper { text-align: center; margin-top: 30px; }
+
+.submit-btn {
+    background: var(--red);
+    color: var(--white);
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.submit-btn:hover:not(:disabled) {
+    background: #b91c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(220,38,38,0.3);
+}
+
+.submit-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.success-msg, .error-msg {
+    padding: 16px;
+    border-radius: 8px;
+    margin: 20px 0;
+    display: none;
+    font-weight: 500;
+}
+
+.success-msg {
+    background: #d1e7dd;
+    color: #0f5132;
+    border-left: 5px solid #28a745;
+}
+
+.error-msg {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 5px solid var(--red);
+}
+
+.honeypot { position: absolute; left: -9999px; }
+
+/* FOOTER */
+footer {
+    background: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.95em;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h2 { font-size: 2.4em; }
+    .hero p { font-size: 1.15em; }
+    main { padding: 35px 20px; }
+    .form-section { padding: 30px 20px; }
+    .form-grid { grid-template-columns: 1fr; }
+    .unit-title { font-size: 2em; }
+}

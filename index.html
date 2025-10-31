@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pohotovostná motorizovaná jednotka KR PZ Košice – Výberové konanie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- 1. PZ LOGO NA VRCHU -->
+        <header class="logo-section">
+            <img src="https://bzenica.sk/wp-content/uploads/2023/04/policia.png" 
+                 alt="Emblém Policajného zboru SR" class="pz-logo">
+            <h1 class="unit-title">Pohotovostná motorizovaná jednotka</h1>
+            <p class="unit-subtitle">Krajské riaditeľstvo Policajného zboru v Košiciach</p>
+        </header>
+
+        <!-- 2. HERO S OBRÁZKOM AKO POZADIE NADPISU -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Výberové konanie otvorené</h1>
+                <p>Prihláste sa do elitnej pohotovostnej jednotky KR PZ Košice a staňte sa súčasťou profesionálneho tímu</p>
+            </div>
+        </section>
+
+        <!-- HLAVNÝ OBSAH -->
+        <main>
+            <section>
+                <h2>O Pohotovostnej motorizovanej jednotke</h2>
+                <p class="intro">
+                    Pohotovostná motorizovaná jednotka (PMJ) je špecializovaný útvar KR PZ Košice určený na rýchle a efektívne zásahy v núdzových situáciách. 
+                    Zabezpečujeme okamžité reakcie pri dopravných nehodách, 
+                    hľadaní osôb, kontrole verejného poriadku a podporu iných policajných operácií v celom Košickom kraji.
+                </p>
+            </section>
+
+            <section>
+                <h2>Základné požiadavky na uchádzačov</h2>
+                <div class="requirements">
+                    <div class="req-item">
+                        <i class="fas fa-passport"></i>
+                        <strong>Občianstvo SR</strong>
+                        Trvalý pobyt na území Slovenskej republiky
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <strong>Vek 18 – 40 rokov</strong>
+                        Výnimky pre kandidátov s relevantnou praxou
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <strong>Úplné stredné vzdelanie</strong>
+                        S maturitou (výhodou vysokoškolské)
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-id-card"></i>
+                        <strong>Vodičský preukaz B</strong>
+                        Výhodou A (motocykle) alebo C
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-gavel"></i>
+                        <strong>Bezúhonnosť</strong>
+                        Čistý register trestov
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-heartbeat"></i>
+                        <strong>Zdravotná spôsobilosť</strong>
+                        Vrátane psychickej odolnosti
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Postup výberového konania</h2>
+                <ol class="process">
+                    <li><strong>Podanie prihlášky</strong> – online alebo osobne</li>
+                    <li><strong>Administratívna kontrola</strong> – do 3 dní</li>
+                    <li><strong>Fyzické testy</strong> – beh, sila, koordinácia</li>
+                    <li><strong>Psychologické testy a pohovor</strong></li>
+                    <li><strong>Lekárska prehliadka</strong></li>
+                    <li><strong>Odborná príprava</strong> – Následne budete musieť absolovovať kurzy</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>Podajte elektronickú prihlášku</h2>
+                <div class="form-section">
+                    <form id="recruitmentForm" novalidate>
+                        <div class="honeypot">
+                            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Meno a priezvisko *</label>
+                                <input type="text" id="name" name="Meno" required placeholder="Ján Novák">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="Email" required placeholder="jan@dajtucochces.com">
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="phone">Telefón *</label>
+                                <input type="tel" id="phone" name="Telefónne číslo" required placeholder="IC Číslo">
+                            </div>
+                            <div class="form-group">
+                                <label for="birthdate">Dátum narodenia *</label>
+                                <input type="date" id="birthdate" name="Dátum narodenia" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="education">Vzdelanie *</label>
+                                <select id="education" name="Vzdelanie" required>
+                                    <option value="">-- Vyberte --</option>
+                                    <option value="Stredoškolské">Stredné s maturitou</option>
+                                    <option value="VŠ I. stupeň">VŠ I. stupeň</option>
+                                    <option value="VŠ II. stupeň">VŠ II. stupeň</option>
+                                    <option value="VŠ III. stupeň">VŠ III. stupeň</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="driving_license">Vodičský preukaz *</label>
+                                <select id="driving_license" name="Držitelné vodičské oprávnenia" required>
+                                    <option value="">-- Vyberte --</option>
+                                    <option value="B">Skupina B</option>
+                                    <option value="B+A">B + A</option>
+                                    <option value="B+C">B + C</option>
+                                    <option value="B+A+C">B + A + C</option>
+                                    <option value="ine">Iné</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Motivačný list (max. 800 znakov) *</label>
+                            <textarea id="message" name="Motivačný list" required placeholder="Prečo chcete byť v PMJ?"></textarea>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="gdpr" name="gdpr" required>
+                            <label for="gdpr">Súhlasím so spracovaním <a href="#" target="_blank">osobných údajov</a> *</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">Prečítal som <a href="#" target="_blank">podmienky</a> a spĺňam požiadavky *</label>
+                        </div>
+
+                        <div class="submit-wrapper">
+                            <button type="submit" class="submit-btn" id="submitBtn">
+                                <i class="fas fa-paper-plane"></i> Odoslať prihlášku
+                            </button>
+                        </div>
+
+                        <div class="success-msg" id="successMsg">
+                            <i class="fas fa-check-circle"></i> Prihláška bola úspešne odoslaná!
+                        </div>
+                        <div class="error-msg" id="errorMsg">
+                            <i class="fas fa-exclamation-triangle"></i> Chyba pri odosielaní. Skúste znova.
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2025 Krajské riaditeľstvo Policajného zboru v Košiciach, by quiny</p>
+            <p>Komenského 52, 040 01 Košice | Tel: +421 55 620 1111 - ŠPEKULANTI NEVOLAŤ| </p>
+        </footer>
+    </div>
+
+    <script>
+        const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1433853667454357647/dY56jmFgMvU_SOiPn47dukSjTbylgD19woaXBRzRmuCVBA4Hp5AKZSfG5M3XlTuVLsJn';
+        const form = document.getElementById('recruitmentForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMsg = document.getElementById('successMsg');
+        const errorMsg = document.getElementById('errorMsg');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (document.getElementById('website').value) return showError();
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Odosielam...';
+
+            const formData = new FormData(form);
+            const data = {
+                embeds: [{
+                    title: "Nová prihláška – PMJ KR PZ Košice",
+                    color: 3447003,
+                    fields: [],
+                    timestamp: new Date().toISOString(),
+                    footer: { text: "KR PZ Košice" }
+                }]
+            };
+
+            for (let [key, value] of formData.entries()) {
+                if (!['website', 'gdpr', 'terms'].includes(key)) {
+                    data.embeds[0].fields.push({
+                        name: key.charAt(0).toUpperCase() + key.slice(1).replace(/_/g, ' '),
+                        value: value || '—',
+                        inline: key === 'email' || key === 'phone'
+                    });
+                }
+            }
+
+            try {
+                const res = await fetch(DISCORD_WEBHOOK, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                if (res.ok) { showSuccess(); form.reset(); }
+                else throw new Error();
+            } catch { showError(); }
+            finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Odoslať prihlášku';
+            }
+        });
+
+        function showSuccess() {
+            successMsg.style.display = 'block'; errorMsg.style.display = 'none';
+            setTimeout(() => successMsg.style.display = 'none', 8000);
+        }
+        function showError() {
+            errorMsg.style.display = 'block'; successMsg.style.display = 'none';
+            setTimeout(() => errorMsg.style.display = 'none', 8000);
+        }
+    </script>
+</body>
+</html>
